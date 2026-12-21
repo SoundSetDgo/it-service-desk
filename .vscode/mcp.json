@@ -1,1 +1,12 @@
-{"servers":{"github":{"type":"http","url":"https://api.githubcopilot.com/mcp/","headers":{"X-MCP-Readonly":"true","X-MCP-Toolsets":"issues,pull_requests"}}}}
+{
+    "servers": {
+        "github": {
+            "type": "http",
+            "url": "https://api.githubcopilot.com/mcp/",
+            "headers": {
+                "X-MCP-Readonly": "true",
+                "X-MCP-Toolsets": "issues,pull_requests"
+            }
+        }
+    }
+}
